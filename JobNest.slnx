@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JobNest.Api/JobNest.Api.csproj" />
+  <Project Path="JobNest.Application/JobNest.Application.csproj" />
+  <Project Path="JobNest.Domain/JobNest.Domain.csproj" />
+  <Project Path="JobNest.Infrastructure/JobNest.Infrastructure.csproj" />
+</Solution>
